@@ -282,7 +282,7 @@
                 <p class="text-xs text-slate-500 mt-2">Yeni harcama yapılmadığı varsayılır.</p>
               </div>
 
-              <div>
+              <div><label for="card-period" class="block text-sm font-semibold text-slate-200 mb-2">Faiz referans dönemi</label><select id="card-period" class="form-field"><option value="2026-11" selected>Kasım 2026 · halen geçerli</option><option value="2026-12">Aralık 2026 · 1 Aralıkta geçerli olacak</option></select><p class="text-xs text-slate-500 mt-2">TCMB aylık azami akdi oranları; banka daha düşük uygulayabilir. Gelecek tarife Kasım işlemlerine uygulanmaz.</p></div><div>
                 <div class="flex items-center justify-between gap-3 mb-2">
                   <label for="interest-rate" class="block text-sm font-semibold text-slate-200">Aylık faiz oranı</label>
                   <span class="text-xs text-slate-500">Vergiler hariç</span>
@@ -302,22 +302,10 @@
                     %4,25<br><span class="opacity-70">180 bin üstü</span>
                   </button>
                 </div>
-                <p class="text-xs text-slate-500 mt-2">Temmuz 2026 TCMB azami akdi oranlarına göre hızlı seçimlerdir. Bankanız daha düşük oran uygulayabilir.</p>
+                <p class="text-xs text-slate-500 mt-2">Seçili dönemin TCMB azami aylık akdi oranlarına göre hızlı seçimlerdir; nakit çekim veya gecikme faizi değildir. Kontrol: 25 Kasım 2026. <a class="text-emerald-400" href="https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Main%2BMenu/Istatistikler/Bankacilik%2BVerileri/Kredi_Karti_Islemlerinde_Uygulanacak_Azami_Faiz_Oranlari">TCMB resmî tablo</a>.</p>
               </div>
 
-              <div>
-                <label for="minimum-rate" class="block text-sm font-semibold text-slate-200 mb-2">Asgari ödeme oranı</label>
-                <div class="relative">
-                  <input id="minimum-rate" type="number" min="1" max="100" step="1" value="40" class="form-field pr-10" inputmode="decimal" required />
-                  <span class="absolute right-4 top-1/2 -translate-y-1/2 text-slate-500 font-semibold">%</span>
-                </div>
-                <div class="flex gap-2 mt-3">
-                  <button type="button" class="quick-min flex-1 rounded-lg border border-white/8 px-3 py-2 text-xs text-slate-400 hover:text-emerald-400 hover:border-emerald-500/40 hover:bg-emerald-500/10 transition-all" data-min="20">%20 uygula</button>
-                  <button type="button" class="quick-min flex-1 rounded-lg border border-emerald-500/35 bg-emerald-500/10 px-3 py-2 text-xs text-emerald-400 transition-all" data-min="40">%40 uygula</button>
-                </div>
-                <p class="text-xs text-slate-500 mt-2">BDDK kararına göre kart limiti 50.000 TL ve altındaysa %20, üzerindeyse %40 uygulanır.</p>
-              </div>
-
+              <div><label for="card-limit" class="block text-sm font-semibold text-slate-200 mb-2">Kart limiti (TL)</label><input id="card-limit" type="number" min="0.01" step="0.01" class="form-field" placeholder="Kart limitinizi girin" required><label for="minimum-rate" class="block text-sm font-semibold text-slate-200 mt-3 mb-2">Limite göre asgari ödeme oranı (%)</label><input id="minimum-rate" type="number" class="form-field" readonly required placeholder="Kart limitiyle belirlenir"><p class="text-xs text-slate-500 mt-2">19 Kasım 2026 tarihli BDDK 11605: limit ≤100.000 TL %20; 100.000–200.000 TL arası (üst sınır dahil) %30; >200.000 TL %40. Oran dönem borcuna uygulanır. <a class="text-emerald-400" href="https://www.bddk.org.tr/Mevzuat/DokumanGetir/1353">Resmî karar</a>. Kontrol: 25 Kasım 2026.</p></div>
               <div>
                 <label for="extra-payment" class="block text-sm font-semibold text-slate-200 mb-2">Aylık ekstra ödeme <span class="font-normal text-slate-500">(opsiyonel)</span></label>
                 <div class="relative">
@@ -518,8 +506,8 @@
               </div>
               <div>
                 <h3 class="font-semibold text-slate-200 mb-2">BDDK asgari ödeme oranı</h3>
-                <p class="mb-3">BDDK'nın 10970 sayılı kararına göre asgari tutar, kart limiti 50.000 TL ve altındaysa dönem borcunun %20'si; limit 50.000 TL'nin üzerindeyse %40'ıdır. Eşik dönem borcuna değil kart limitine göre uygulanır.</p>
-                <a href="https://www.bddk.org.tr/Mevzuat/DokumanGetir/1255" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300">BDDK 10970 sayılı karar →</a>
+                <p class="mb-3">BDDK'nın 19 Kasım 2026 tarihli 11605 sayılı kararına göre asgari tutar, kart limiti 100.000 TL ve altında %20; 100.000 TL üzerinde ve 200.000 TL dahil %30; 200.000 TL üzerinde %40'tır. Eşik dönem borcuna değil kart limitine göre uygulanır.</p>
+                <a href="https://www.bddk.org.tr/Mevzuat/DokumanGetir/1353" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300">BDDK 11605 sayılı karar →</a>
               </div>
             </div>
           </article>
@@ -531,10 +519,10 @@
           </aside>
         </div>
 
-        <p class="mt-5 text-xs text-slate-500 text-center">Hazırlayan: FinansKolay · Verilerin geçerliliği: 1 Temmuz 2026 · Sayfa güncellemesi: 19 Temmuz 2026 · <a href="mailto:info@finans-kolay.com?subject=Kredi%20kartı%20asgari%20ödeme%20düzeltme" class="text-emerald-400">Düzeltme bildirin</a></p>
+        <p class="mt-5 text-xs text-slate-500 text-center">Hazırlayan: FinansKolay · Verilerin geçerliliği: 1 Temmuz 2026 · Sayfa güncellemesi: 25 Kasım 2026 · <a href="mailto:info@finans-kolay.com?subject=Kredi%20kartı%20asgari%20ödeme%20düzeltme" class="text-emerald-400">Düzeltme bildirin</a></p>
       </div>
     </section>
-  </main>
+  <section class="card p-6 mt-8" style="max-width:1000px;margin:24px auto"><p class="text-xs text-emerald-400">25 Kasım 2026 kaynak güncellemesi</p><h2 class="text-2xl font-bold text-white mt-3">Kart asgarisi ve konut kredisi kuralları değişti</h2><p class="text-slate-400 mt-3">19 Kasım BDDK kararları işlendi. Kart limitine göre %20/%30/%40 dilimleri ile konut sahipliğine bağlı kredi sınırı aynı rehberde açıklandı. Sabit ödeme/peşinat senaryoları bankanın kredi onayı değildir.</p><a class="text-emerald-400 inline-block mt-4" href="kasim-2026-bddk-kart-konut-kredisi-rehberi.html">Kaynak, yöntem ve güncel bilgiler →</a></section></main>
 
 <footer class="bg-navy-950 border-t border-white/5">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
@@ -676,11 +664,7 @@
       return remaining ? `${years} yıl ${remaining} ay` : `${years} yıl`;
     }
 
-    function recommendedRate(debt) {
-      if (debt < 30000) return 3.25;
-      if (debt <= 180000) return 3.75;
-      return 4.25;
-    }
+    function cardInterestRate(debt,period){const rates=period==='2026-12'?[3.08,3.58,4.08]:[3.25,3.75,4.25];return debt<30000?rates[0]:debt<=180000?rates[1]:rates[2];}function recommendedRate(debt){return cardInterestRate(debt,document.getElementById('card-period').value);}function syncCardPeriod(){const period=document.getElementById('card-period').value,rates=period==='2026-12'?[3.08,3.58,4.08]:[3.25,3.75,4.25];document.querySelectorAll('.quick-rate').forEach((btn,i)=>{btn.dataset.rate=String(rates[i]);btn.innerHTML='%'+rates[i].toFixed(2).replace('.',',')+'<br><span class="opacity-70">'+['30 bin altı','30–180 bin','180 bin üstü'][i]+'</span>';});interestInput.value=recommendedRate(Number(debtInput.value)||0).toFixed(2);delete interestInput.dataset.userEdited;updateRateButtonState();}document.getElementById('card-period').addEventListener('change',syncCardPeriod);
 
     function updateRateButtonState() {
       const rate = Number(interestInput.value);
@@ -696,20 +680,7 @@
       });
     });
 
-    document.querySelectorAll('.quick-min').forEach(btn => {
-      btn.addEventListener('click', () => {
-        minRateInput.value = btn.dataset.min;
-        document.querySelectorAll('.quick-min').forEach(item => {
-          const selected = item === btn;
-          item.classList.toggle('text-emerald-400', selected);
-          item.classList.toggle('border-emerald-500/35', selected);
-          item.classList.toggle('bg-emerald-500/10', selected);
-          item.classList.toggle('text-slate-400', !selected);
-          item.classList.toggle('border-white/8', !selected);
-        });
-      });
-    });
-
+function cardMinimumPercent(limit){if(!Number.isFinite(limit)||limit<=0)return null;return limit<=100000?20:limit<=200000?30:40;}const cardLimitInput=document.getElementById('card-limit');function syncCardMinimum(){const raw=cardLimitInput.value.trim(),rate=raw?cardMinimumPercent(Number(raw)):null;minRateInput.value=rate===null?'':rate;}cardLimitInput.addEventListener('input',syncCardMinimum);syncCardMinimum();
     interestInput.addEventListener('input', updateRateButtonState);
     debtInput.addEventListener('change', () => {
       if (!interestInput.dataset.userEdited) {
@@ -842,7 +813,9 @@
 
       const debt = Number(debtInput.value);
       const interestRate = Number(interestInput.value);
+      syncCardMinimum();
       const minimumRate = Number(minRateInput.value);
+      if (!cardLimitInput.value.trim() || cardMinimumPercent(Number(cardLimitInput.value))===null) return showError('Geçerli kart limitini girin.');
       const extraPayment = Math.max(0, Number(extraInput.value) || 0);
       const includeTaxes = includeTaxesInput.checked;
 
@@ -894,9 +867,9 @@
     });
 
     // Render a useful initial example without requiring an extra click.
-    form.requestSubmit();
+    syncCardPeriod(); // Wait for a valid card limit before producing a plan.
   </script>
 
-<script data-site-shell>function toggleMenu(){const menu=document.getElementById('mobile-menu');if(!menu)return;menu.classList.toggle('open');const button=document.getElementById('burger');if(button)button.setAttribute('aria-expanded',menu.classList.contains('open'));}document.querySelectorAll('#mobile-menu a').forEach(link=>link.addEventListener('click',()=>{const menu=document.getElementById('mobile-menu');if(menu)menu.classList.remove('open');const button=document.getElementById('burger');if(button)button.setAttribute('aria-expanded','false');}));const siteHeader=document.querySelector('header');window.addEventListener('scroll',()=>{if(siteHeader)siteHeader.style.boxShadow=window.scrollY>10?'0 4px 32px rgba(0,0,0,.4)':'none';},{passive:true});</script></body>
+</body>
 </html>
 
