@@ -170,16 +170,16 @@
             Aylık Faiz Oranı <span class="text-slate-500 font-normal normal-case">(kredi kartı akdi faizi)</span>
           </label>
           <div class="relative">
-            <input type="number" id="faiz" class="finput pr-10" placeholder="3.50" min="0.1" max="20" step="0.1" oninput="clearErr('faiz')"/>
+            <input type="number" id="faiz" class="finput pr-10" placeholder="Ekstredeki oran" min="0.1" max="20" step="0.01" oninput="clearErr('faiz')"/>
             <span class="absolute right-3.5 top-1/2 -translate-y-1/2 text-slate-500 text-sm select-none">%</span>
           </div>
           <p id="faiz-err" class="text-xs text-rose-400 mt-1.5 hidden">Geçerli bir oran girin (0.1–20).</p>
           <div class="flex gap-1.5 mt-2 flex-wrap">
-            <span class="qtag" onclick="sv('faiz',3.25)">%3.25</span>
-            <span class="qtag" onclick="sv('faiz',3.75)">%3.75</span>
-            <span class="qtag" onclick="sv('faiz',4.25)">%4.25</span>
+            <span class="qtag" onclick="sv('faiz',3.08)">%3,08</span>
+            <span class="qtag" onclick="sv('faiz',3.58)">%3,58</span>
+            <span class="qtag" onclick="sv('faiz',4.08)">%4,08</span>
           </div>
-          <p class="text-xs text-slate-500 mt-2 leading-relaxed">Hızlı oranlar, TCMB'nin 1 Temmuz 2026 tarihli TL kredi kartı azami akdi oranlarıdır. Bankanız daha düşük oran uygulayabilir; ekstrenizdeki oranı girin.</p>
+          <p class="text-xs text-slate-500 mt-2 leading-relaxed">Hızlı oranlar, TCMB'nin 1 Aralık 2026 geçerli TL alışveriş azami aylık akdi oranlarıdır: dönem borcu 30.000 TL altı %3,08; 30.000–180.000 TL dahil %3,58; üzeri %4,08. İlan günü tabloda ayrı belirtilmiyor; önceki kontrol 25 Kasım, yeniden kontrol 1 Aralık 2026. Bankanız daha düşük oran uygulayabilir; ekstrenizdeki oranı girin.</p>
         </div>
 
         <!-- Aylık ödeme -->

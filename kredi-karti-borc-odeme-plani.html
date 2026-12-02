@@ -282,27 +282,27 @@
                 <p class="text-xs text-slate-500 mt-2">Yeni harcama yapılmadığı varsayılır.</p>
               </div>
 
-              <div><label for="card-period" class="block text-sm font-semibold text-slate-200 mb-2">Faiz referans dönemi</label><select id="card-period" class="form-field"><option value="2026-11" selected>Kasım 2026 · halen geçerli</option><option value="2026-12">Aralık 2026 · 1 Aralıkta geçerli olacak</option></select><p class="text-xs text-slate-500 mt-2">TCMB aylık azami akdi oranları; banka daha düşük uygulayabilir. Gelecek tarife Kasım işlemlerine uygulanmaz.</p></div><div>
+              <div><label for="card-period" class="block text-sm font-semibold text-slate-200 mb-2">Faiz referans dönemi</label><select id="card-period" class="form-field"><option value="2026-12" selected>Aralık 2026 · güncel dönem</option><option value="2026-11">Kasım 2026 · geçmiş dönem karşılaştırması</option></select><p class="text-xs text-slate-500 mt-2">TCMB aylık azami akdi oranları; banka daha düşük uygulayabilir. Aralık tarifesi geçmiş Kasım işlemlerine geriye dönük uygulanmaz.</p></div><div>
                 <div class="flex items-center justify-between gap-3 mb-2">
                   <label for="interest-rate" class="block text-sm font-semibold text-slate-200">Aylık faiz oranı</label>
                   <span class="text-xs text-slate-500">Vergiler hariç</span>
                 </div>
                 <div class="relative">
-                  <input id="interest-rate" type="number" min="0" max="20" step="0.01" value="3.75" class="form-field pr-10" inputmode="decimal" required />
+                  <input id="interest-rate" type="number" min="0" max="20" step="0.01" value="3.58" class="form-field pr-10" inputmode="decimal" required />
                   <span class="absolute right-4 top-1/2 -translate-y-1/2 text-slate-500 font-semibold">%</span>
                 </div>
                 <div class="grid grid-cols-3 gap-2 mt-3" aria-label="TCMB faiz önerileri">
-                  <button type="button" class="quick-rate rounded-lg border border-white/8 px-2 py-2 text-[11px] sm:text-xs text-slate-400" data-rate="3.25">
-                    %3,25<br><span class="opacity-70">30 bin altı</span>
+                  <button type="button" class="quick-rate rounded-lg border border-white/8 px-2 py-2 text-[11px] sm:text-xs text-slate-400" data-rate="3.08">
+                    %3,08<br><span class="opacity-70">30 bin altı</span>
                   </button>
-                  <button type="button" class="quick-rate active rounded-lg border border-white/8 px-2 py-2 text-[11px] sm:text-xs text-slate-400" data-rate="3.75">
-                    %3,75<br><span class="opacity-70">30–180 bin</span>
+                  <button type="button" class="quick-rate active rounded-lg border border-white/8 px-2 py-2 text-[11px] sm:text-xs text-slate-400" data-rate="3.58">
+                    %3,58<br><span class="opacity-70">30–180 bin</span>
                   </button>
-                  <button type="button" class="quick-rate rounded-lg border border-white/8 px-2 py-2 text-[11px] sm:text-xs text-slate-400" data-rate="4.25">
-                    %4,25<br><span class="opacity-70">180 bin üstü</span>
+                  <button type="button" class="quick-rate rounded-lg border border-white/8 px-2 py-2 text-[11px] sm:text-xs text-slate-400" data-rate="4.08">
+                    %4,08<br><span class="opacity-70">180 bin üstü</span>
                   </button>
                 </div>
-                <p class="text-xs text-slate-500 mt-2">Seçili dönemin TCMB azami aylık akdi oranlarına göre hızlı seçimlerdir; nakit çekim veya gecikme faizi değildir. Kontrol: 25 Kasım 2026. <a class="text-emerald-400" href="https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Main%2BMenu/Istatistikler/Bankacilik%2BVerileri/Kredi_Karti_Islemlerinde_Uygulanacak_Azami_Faiz_Oranlari">TCMB resmî tablo</a>.</p>
+                <p class="text-xs text-slate-500 mt-2">Seçili dönemin TCMB azami aylık akdi oranlarına göre hızlı seçimlerdir; nakit çekim veya gecikme faizi değildir. Kontrol: 1 Aralık 2026. İlan günü tabloda ayrı belirtilmiyor; Aralık satırı 25 Kasım kaynak kontrolünde görülmüştü, geçerlilik 1 Aralık. <a class="text-emerald-400" href="https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Main%2BMenu/Istatistikler/Bankacilik%2BVerileri/Kredi_Karti_Islemlerinde_Uygulanacak_Azami_Faiz_Oranlari">TCMB resmî tablo</a>.</p>
               </div>
 
               <div><label for="card-limit" class="block text-sm font-semibold text-slate-200 mb-2">Kart limiti (TL)</label><input id="card-limit" type="number" min="0.01" step="0.01" class="form-field" placeholder="Kart limitinizi girin" required><label for="minimum-rate" class="block text-sm font-semibold text-slate-200 mt-3 mb-2">Limite göre asgari ödeme oranı (%)</label><input id="minimum-rate" type="number" class="form-field" readonly required placeholder="Kart limitiyle belirlenir"><p class="text-xs text-slate-500 mt-2">19 Kasım 2026 tarihli BDDK 11605: limit ≤100.000 TL %20; 100.000–200.000 TL arası (üst sınır dahil) %30; >200.000 TL %40. Oran dönem borcuna uygulanır. <a class="text-emerald-400" href="https://www.bddk.org.tr/Mevzuat/DokumanGetir/1353">Resmî karar</a>. Kontrol: 25 Kasım 2026.</p></div>
@@ -501,7 +501,7 @@
             <div class="grid md:grid-cols-2 gap-6 text-sm text-slate-400 leading-relaxed">
               <div>
                 <h3 class="font-semibold text-slate-200 mb-2">TCMB azami faiz oranları</h3>
-                <p class="mb-3">1 Temmuz 2026 itibarıyla TL bireysel kartlarda dönem borcu 30.000 TL'nin altındaysa aylık azami akdi oran %3,25; 30.000–180.000 TL arasındaysa %3,75; 180.000 TL üzerindeyse %4,25'tir. Bunlar üst sınırdır; bankanız daha düşük oran uygulayabilir.</p>
+                <p class="mb-3">1 Aralık 2026 itibarıyla TL bireysel kartlarda dönem borcu 30.000 TL'nin altındaysa aylık azami akdi oran %3,08; 30.000–180.000 TL arasındaysa %3,58; 180.000 TL üzerindeyse %4,08'dir. Bunlar üst sınırdır; bankanız daha düşük oran uygulayabilir.</p>
                 <a href="https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Main%2BMenu/Istatistikler/Bankacilik%2BVerileri/Kredi_Karti_Islemlerinde_Uygulanacak_Azami_Faiz_Oranlari" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300">TCMB güncel oran tablosu →</a>
               </div>
               <div>
@@ -519,7 +519,7 @@
           </aside>
         </div>
 
-        <p class="mt-5 text-xs text-slate-500 text-center">Hazırlayan: FinansKolay · Verilerin geçerliliği: 1 Temmuz 2026 · Sayfa güncellemesi: 25 Kasım 2026 · <a href="mailto:info@finans-kolay.com?subject=Kredi%20kartı%20asgari%20ödeme%20düzeltme" class="text-emerald-400">Düzeltme bildirin</a></p>
+        <p class="mt-5 text-xs text-slate-500 text-center">Hazırlayan: FinansKolay · Faiz tarifesi geçerliliği: 1 Aralık 2026 · Sayfa güncellemesi: 1 Aralık 2026 · <a href="mailto:info@finans-kolay.com?subject=Kredi%20kartı%20asgari%20ödeme%20düzeltme" class="text-emerald-400">Düzeltme bildirin</a></p>
       </div>
     </section>
   <section class="card p-6 mt-8" style="max-width:1000px;margin:24px auto"><p class="text-xs text-emerald-400">25 Kasım 2026 kaynak güncellemesi</p><h2 class="text-2xl font-bold text-white mt-3">Kart asgarisi ve konut kredisi kuralları değişti</h2><p class="text-slate-400 mt-3">19 Kasım BDDK kararları işlendi. Kart limitine göre %20/%30/%40 dilimleri ile konut sahipliğine bağlı kredi sınırı aynı rehberde açıklandı. Sabit ödeme/peşinat senaryoları bankanın kredi onayı değildir.</p><a class="text-emerald-400 inline-block mt-4" href="kasim-2026-bddk-kart-konut-kredisi-rehberi.html">Kaynak, yöntem ve güncel bilgiler →</a></section></main>
