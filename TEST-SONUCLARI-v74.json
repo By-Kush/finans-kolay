@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-03",
+  "html": 172,
+  "jsonld": 166,
+  "inline_javascript": 276,
+  "sitemap_urls": 158,
+  "noindex_excluded": 14,
+  "same_site_links_and_fragments": 6171,
+  "homepage_visible_card_css": "4 desktop / 2 mobile; existing two-row limit retained",
+  "header_footer": "exact match with index for both new reports",
+  "calculator_runtime": {
+    "method": "Actual calculator JavaScript executed in isolated minimal DOM; not browser rendering",
+    "results": [
+      {
+        "name": "ocak-2027-emekli-zam-senaryosu-hesaplama.html",
+        "zero": "%9,49",
+        "one": "%10,58",
+        "result": "Altı aylık senaryo: %10,58 · Değişim: 2.491,85 TL · Yeni kök aylık senaryosu: 26.043,85 TL"
+      },
+      {
+        "name": "ocak-2027-memur-maasi-enflasyon-farki-hesaplama.html",
+        "zero": "%7,44",
+        "one": "%8,51",
+        "result": "Altı aylık TÜFE: %10,58 · Enflasyon farkı: %3,35 · Toplam artış: %8,51 · Maaş senaryosu: 65.107,97 TL"
+      },
+      {
+        "name": "2026-yil-sonu-enflasyon-senaryosu-hesaplama.html",
+        "zero": "%28,94",
+        "one": "%30,23",
+        "result": "2026 yıl sonu TÜFE senaryosu: %30,23 · Aralık kullanıcı varsayımı: %1,00"
+      },
+      {
+        "name": "kira-artis-orani-hesaplama.html",
+        "increase": "6.226 TL",
+        "newRent": "26.226 TL",
+        "annual": "314.712 TL"
+      }
+    ],
+    "errors": []
+  },
+  "rendering": "Not tested: installed Chromium launcher has no browser binary. No claim of visual browser testing.",
+  "errors": []
+}
