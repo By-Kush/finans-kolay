@@ -91,12 +91,12 @@
 <form id="calc" class="bg-navy-800 rounded-2xl border border-white/5 p-6 sm:p-8 shadow-xl space-y-5">
 <label>Anapara (TL)<input id="amount" type="number" min="1" step="0.01" value="100000" required>
 </label>
-<label>Yıllık brüt faiz (%)<input id="rate" type="number" min="0" max="500" step="0.01" value="44.4" required>
+<label>Yıllık brüt faiz (%)<input id="rate" type="number" min="0" max="500" step="0.01" placeholder="Bankanızın yıllık brüt teklifi" required>
 </label>
 <label>Vade (gün)<input id="days" type="number" min="1" max="3660" step="1" value="32" required>
 </label>
-<label>Stopaj oranı (%)<input id="tax" type="number" min="0" max="100" step="0.01" value="17.5" required>
-<small>%44,4, TCMB'nin 17 Eylül 2026 tarihli PPK özetinde yer alan 4 Eylül haftası TL mevduat akım faizidir; banka teklifiniz farklı olabilir.</small>
+<label>Stopaj oranı (%)<input id="tax" type="number" min="0" max="100" step="0.01" placeholder="Ürününüze uygun stopaj" required>
+<small>10 Aralık 2026 kontrolü: faiz ve stopajı kendi ürününüz için doğrulayın. Politika faizi mevduat teklifi değildir; eski Eylül piyasa oranı güncel varsayılan olarak kullanılmaz.</small>
 </label>
 <div id="err" class="hidden text-rose-300 text-sm">Lütfen geçerli değerler girin.</div>
 <button class="w-full py-4 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold transition">Hesapla</button>
@@ -188,7 +188,7 @@
 </div>
 </div>
 </section>
-<section class="card p-6 mt-8"><p class="text-xs text-emerald-400 font-bold uppercase">TÜİK · 9 Kasım 2026</p><h2 class="text-xl font-bold text-white mt-2">Brüt faiz ile reel getiri aynı değildir</h2><p class="text-sm text-slate-400 mt-3">Ekim 2026’da TÜFE sonrası aylık brüt mevduat reel getirisi %0,39 oldu. Kendi nominal kazancınızı enflasyondan arındırmak için yeni aracı kullanın.</p><a class="inline-block text-emerald-400 mt-4" href="ekim-2026-yatirim-araclari-reel-getiri-raporu.html">Reel getiri aracını aç →</a></section></main>
+<section class="card p-6 mt-8"><p class="text-xs text-emerald-400 font-bold uppercase">TÜİK · 9 Kasım 2026</p><h2 class="text-xl font-bold text-white mt-2">Brüt faiz ile reel getiri aynı değildir</h2><p class="text-sm text-slate-400 mt-3">Ekim 2026’da TÜFE sonrası aylık brüt mevduat reel getirisi %0,39 oldu. Kendi nominal kazancınızı enflasyondan arındırmak için yeni aracı kullanın.</p><a class="inline-block text-emerald-400 mt-4" href="ekim-2026-yatirim-araclari-reel-getiri-raporu.html">Reel getiri aracını aç →</a></section><section class="card p-6" style="max-width:1000px;margin:24px auto"><p class="text-xs text-emerald-400">10 Aralık 2026 güncellemesi</p><h2 class="text-xl font-bold text-white mt-3">Faiz kararı ile banka teklifini ayırın</h2><p class="text-sm text-slate-400 mt-3">10 Aralık kararı sonrası hesapta kendi faiz ve stopajınızı kullanın. Alanlar resmî banka fiyatı varmış izlenimi yaratmamak için boş açılır. <a class="text-emerald-400" href="aralik-2026-faiz-karari-mevduat-kredi-etkisi.html">Yeni kaynaklı rapor</a>.</p></section></main>
 <section class="py-10 bg-navy-900 border-t border-white/5">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="rounded-2xl border border-emerald-500/15 bg-navy-800 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
@@ -299,7 +299,7 @@
 
       </div>
   </footer>
-<script>const num=id=>Number(document.getElementById(id).value),tr=n=>Number(n).toLocaleString('tr-TR',{maximumFractionDigits:2}),money=n=>tr(n)+' TL';function error(){document.getElementById('err').classList.remove('hidden')}function show(a,b,c){showText(money(a),b,c)}function showText(a,b,c){document.getElementById('err').classList.add('hidden');document.getElementById('r0').textContent=a;document.getElementById('r1').textContent=money(b);document.getElementById('r2').textContent=money(c)}document.getElementById('calc').addEventListener('submit',e=>{e.preventDefault();const a=num('amount'),r=num('rate'),d=num('days'),t=num('tax');if(a<=0||r<0||d<=0||t<0||t>100)return error();const gross=a*r/100*d/365,tax=gross*t/100;show(gross,tax,a+gross-tax);});const mode=document.getElementById('mode');if(mode&&document.getElementById('dynamicLabel'))mode.addEventListener('change',()=>{document.getElementById('dynamicLabel').childNodes[0].nodeValue=mode.value==='rate'?'Yeni maaş (TL)':'Zam oranı (%)'});document.getElementById('calc').requestSubmit();</script>
+<script>const num=id=>Number(document.getElementById(id).value),tr=n=>Number(n).toLocaleString('tr-TR',{maximumFractionDigits:2}),money=n=>tr(n)+' TL';function error(){document.getElementById('err').classList.remove('hidden')}function show(a,b,c){showText(money(a),b,c)}function showText(a,b,c){document.getElementById('err').classList.add('hidden');document.getElementById('r0').textContent=a;document.getElementById('r1').textContent=money(b);document.getElementById('r2').textContent=money(c)}document.getElementById('calc').addEventListener('submit',e=>{e.preventDefault();const raw=['amount','rate','days','tax'].map(id=>document.getElementById(id).value),a=num('amount'),r=num('rate'),d=num('days'),t=num('tax');if(raw.some(v=>!v.trim())||[a,r,d,t].some(v=>!Number.isFinite(v))||a<=0||r<0||r>500||!Number.isInteger(d)||d<1||d>3660||t<0||t>100)return error();const gross=a*r/100*d/365,tax=gross*t/100;if(![gross,tax,a+gross-tax].every(Number.isFinite))return error();show(gross,tax,a+gross-tax);});const mode=document.getElementById('mode');if(mode&&document.getElementById('dynamicLabel'))mode.addEventListener('change',()=>{document.getElementById('dynamicLabel').childNodes[0].nodeValue=mode.value==='rate'?'Yeni maaş (TL)':'Zam oranı (%)'});['amount','rate','days','tax'].forEach(id=>document.getElementById(id).addEventListener('input',()=>{['r0','r1','r2'].forEach(k=>document.getElementById(k).textContent='—');document.getElementById('err').classList.add('hidden');}));</script>
 <script data-site-shell>function toggleMenu(){const menu=document.getElementById('mobile-menu');if(!menu)return;menu.classList.toggle('open');const button=document.getElementById('burger');if(button)button.setAttribute('aria-expanded',menu.classList.contains('open'));}document.querySelectorAll('#mobile-menu a').forEach(link=>link.addEventListener('click',()=>{const menu=document.getElementById('mobile-menu');if(menu)menu.classList.remove('open');const button=document.getElementById('burger');if(button)button.setAttribute('aria-expanded','false');}));const siteHeader=document.querySelector('header');window.addEventListener('scroll',()=>{if(siteHeader)siteHeader.style.boxShadow=window.scrollY>10?'0 4px 32px rgba(0,0,0,.4)':'none';},{passive:true});</script>
 </body>
 </html>
