@@ -8,8 +8,8 @@
   <title>Detaylı Vergi + Net Maaş Hesaplayıcı | FinansKolay</title>
 
   <!-- SEO Meta Tags -->
-  <meta name="description" content="Brüt maaşınızı girin; 2026 gelir vergisi dilimlerine göre net maaşınızı, ödenen gelir vergisi, SGK primi ve damga vergisini anında hesaplayın." />
-  <meta name="keywords" content="net maaş hesaplama, brüt net maaş hesaplama, 2026 gelir vergisi dilimi, SGK primi hesaplama, damga vergisi hesaplama, engellilik indirimi hesaplama" />
+  <meta name="description" content="Brüt maaşınızı girin; 2027 gelir vergisi dilimlerine göre net maaşınızı, ödenen gelir vergisi, SGK primi ve damga vergisini anında hesaplayın." />
+  <meta name="keywords" content="net maaş hesaplama, brüt net maaş hesaplama, 2027 gelir vergisi dilimi, SGK primi hesaplama, damga vergisi hesaplama, engellilik indirimi hesaplama" />
   <meta name="author" content="FinansKolay" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://www.finans-kolay.com/detayli-vergi-net-maas-hesaplayici.html" />
@@ -20,7 +20,7 @@
   <meta property="og:locale" content="tr_TR" />
   <meta property="og:url" content="https://www.finans-kolay.com/detayli-vergi-net-maas-hesaplayici.html" />
   <meta property="og:title" content="Detaylı Vergi + Net Maaş Hesaplayıcı | FinansKolay" />
-  <meta property="og:description" content="Brüt maaşınızı girin; 2026 gelir vergisi dilimlerine göre net maaşınızı, gelir vergisi, SGK primi ve damga vergisini hesaplayın." />
+  <meta property="og:description" content="Brüt maaşınızı girin; 2027 gelir vergisi dilimlerine göre net maaşınızı, gelir vergisi, SGK primi ve damga vergisini hesaplayın." />
   <meta property="og:image" content="https://www.finans-kolay.com/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -174,19 +174,19 @@
       </div>
     </div>
   </header>
-<main>
+<main><section class="card p-6" style="max-width:1000px;margin:24px auto"><p class="text-xs text-emerald-400">1 Ocak 2027 · Resmî tarife güncellemesi</p><h2 class="text-xl font-bold text-white mt-3">2027 resmî tarife; önceki yıl varsayılanı kaldırıldı</h2><p class="text-sm text-slate-400 mt-3">GV 337 yayım 31 Aralık 2026, yürürlük 1 Ocak 2027. <a href="https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-20.pdf">Doğrudan tarife</a>. Ücret/diğer gelir ayrımı ve yöntem rehberde. Bordro aracında ÇSGB 2027 tabanı; SGK genel 9 kat tavan aritmetiği; <a href="https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-16-1.pdf#page=5">damga binde 7,59</a> ayrı uygulanır. <a href="2027-gelir-vergisi-tarifesi-net-maas-rehberi.html">Kaynak, dönem ve yöntem</a>.</p></section>
 
   <!-- =================== SAYFA BAŞLIĞI =================== -->
   <section class="hero-bg grid-overlay pt-32 pb-16">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
       <div class="inline-flex items-center gap-2 px-4 py-1.5 bg-emerald-500/10 border border-emerald-500/25 rounded-full mb-6">
-        <span class="badge-pulse text-emerald-400 text-xs font-semibold tracking-wide uppercase">2026 Vergi Dilimleri</span>
+        <span class="badge-pulse text-emerald-400 text-xs font-semibold tracking-wide uppercase">2027 Vergi Dilimleri</span>
       </div>
       <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight mb-5">
         Detaylı Vergi + <span class="text-gradient">Net Maaş Hesaplayıcı</span>
       </h1>
       <p class="text-base sm:text-lg text-slate-400 leading-relaxed max-w-2xl mx-auto">
-        Brüt maaşınızı girin; 2026 gelir vergisi dilimlerine, SGK primine ve damga vergisine göre
+        Brüt maaşınızı girin; 2027 gelir vergisi dilimlerine, SGK primine ve damga vergisine göre
         yıl boyunca sabit ücret varsayımıyla ortalama aylık net tutarı görün.
       </p>
     </div>
@@ -215,9 +215,9 @@
 
             <div>
               <label for="ekGelir" class="block text-sm font-medium text-slate-300 mb-2">Yıllık Ek Gelir (₺) <span class="text-slate-500 font-normal">(opsiyonel)</span></label>
-              <input type="number" id="ekGelir" min="0" step="100" placeholder="Örn: 30000 (ikramiye, prim vb.)"
+              <input type="number" id="ekGelir" value="0" disabled min="0" step="100" placeholder="Örn: 30000 (ikramiye, prim vb.)"
                 class="form-input w-full rounded-xl px-4 py-3 text-white placeholder-slate-500 text-sm" />
-              <p class="text-xs text-slate-500 mt-2">Yalnızca yıllık vergi diliminizi belirlemek için hesaba katılır.</p>
+              <p class="text-xs text-slate-500 mt-2">Bu dar model ek gelir/ikramiyeyi desteklemez; alan kapalıdır. Sabit tam yıl ücret senaryosu kullanılır.</p>
             </div>
 
             <div>
@@ -245,9 +245,9 @@
               <label for="engelliIndirimi" class="block text-sm font-medium text-slate-300 mb-2">Engellilik İndirimi</label>
               <select id="engelliIndirimi" class="form-select w-full rounded-xl px-4 py-3 text-white text-sm">
                 <option value="0">Yok</option>
-                <option value="12000">1. Derece (aylık 12.000 ₺ matrah indirimi)</option>
-                <option value="7000">2. Derece (aylık 7.000 ₺ matrah indirimi)</option>
-                <option value="3000">3. Derece (aylık 3.000 ₺ matrah indirimi)</option>
+                <option value="15000">1. Derece (aylık 15.000 ₺ matrah indirimi)</option>
+                <option value="8900">2. Derece (aylık 8.900 ₺ matrah indirimi)</option>
+                <option value="3800">3. Derece (aylık 3.800 ₺ matrah indirimi)</option>
               </select>
             </div>
 
@@ -361,10 +361,10 @@
           Hesaplama Nasıl Yapılıyor?
         </h3>
         <p class="text-sm text-slate-400 leading-relaxed">
-          SGK işçi primi (%14 malûllük-yaşlılık-genel sağlık + %1 işsizlik sigortası = %15), 2026 SGK prim tavanı olan
-          297.270 ₺/ay üzerinden hesaplanır. Gelir vergisi, yıl boyunca sabit brüt maaş varsayımıyla 2026 ücret
-          gelirlerine ait dilimlere (190.000 ₺'ye kadar %15, 400.000 ₺'ye kadar %20, 1.500.000 ₺'ye kadar %27,
-          5.300.000 ₺'ye kadar %35, üzeri %40) göre kademeli olarak hesaplanır. 2026 asgari ücretine (brüt 33.030 ₺)
+          SGK işçi primi (%14 malûllük-yaşlılık-genel sağlık + %1 işsizlik sigortası = %15), Genel 9 kat kuralı ve 2027 brüt tabandan türetilen prim tavanı olan
+          386.694 ₺/ay ile sınırlı matrah üzerinden hesaplanır (42.966 ×9; FinansKolay türetimi, yeni SGK tablosu alıntısı değil). Gelir vergisi, yıl boyunca sabit brüt maaş varsayımıyla 2027 ücret
+          gelirlerine ait dilimlere (240.000 ₺'ye kadar %15, 500.000 ₺'ye kadar %20, 1.900.000 ₺'ye kadar %27,
+          6.700.000 ₺'ye kadar %35, üzeri %40) göre kademeli olarak hesaplanır. 2027 asgari ücretine (brüt 42.966 ₺)
           karşılık gelen gelir vergisi ve damga vergisi (binde 7,59) tutarı, kanunen istisna olduğu için hesaplanan
           vergiden otomatik olarak düşülür. Engellilik indirimi seçilmişse, ilgili tutar aylık vergi matrahından
           düşülerek hesaplamaya dahil edilir. <strong class="text-slate-300 font-semibold">Medeni durum ve çocuk
@@ -375,16 +375,16 @@
         </p>
         <div class="mt-5 grid grid-cols-1 md:grid-cols-2 gap-4">
           <div class="bg-navy-700/40 rounded-xl p-4 border border-white/5">
-            <p class="text-sm font-semibold text-white mb-2">Kontrol örneği: 2026 asgari ücret</p>
-            <p class="text-xs text-slate-400 leading-relaxed">33.030 TL brüt ücrette %14 SGK ve %1 işsizlik primi kesilir. Gelir ve damga vergisi istisnalarıyla ortalama net tutar 28.075,50 TL olur.</p>
+            <p class="text-sm font-semibold text-white mb-2">Kontrol örneği: 2027 asgari ücret</p>
+            <p class="text-xs text-slate-400 leading-relaxed">42.966 TL brüt ücrette %14 SGK ve %1 işsizlik primi kesilir. Gelir ve damga vergisi istisnalarıyla ortalama net tutar 36.521,10 TL olur.</p>
           </div>
           <div class="bg-navy-700/40 rounded-xl p-4 border border-white/5">
             <p class="text-sm font-semibold text-white mb-2">Resmî kaynaklar ve güncellik</p>
             <p class="text-xs text-slate-400 leading-relaxed">
-              <a class="text-emerald-400 hover:text-emerald-300" target="_blank" rel="noopener noreferrer" href="https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fyardim-kaynaklar%2Fyararli-bilgiler%2Fgelir-vergisi-tarifeleri%2Fgelir-vergisi-tarifesi-2026.pdf">GİB 2026 gelir vergisi tarifesi</a> ·
-              <a class="text-emerald-400 hover:text-emerald-300" target="_blank" rel="noopener noreferrer" href="https://www.sgk.gov.tr/Content/Post/2e0c9e1a-2cfe-4456-af10-49d3de0c58ba/Prime-Esas-Kazanc-Miktarlari-2026-01-14-10-35-39">SGK 2026 prime esas kazançlar</a> ·
-              <a class="text-emerald-400 hover:text-emerald-300" target="_blank" rel="noopener noreferrer" href="https://www.csgb.gov.tr/Media/gm2fekds/asgari-%C3%BCcret-2026.pdf">ÇSGB 2026 asgari ücret</a>.
-              Son güncelleme: 19 Temmuz 2026.
+              <a class="text-emerald-400 hover:text-emerald-300" target="_blank" rel="noopener noreferrer" href="https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-20.pdf">GİB 2027 gelir vergisi tarifesi</a> ·
+              <a class="text-emerald-400 hover:text-emerald-300" target="_blank" rel="noopener noreferrer" href="https://www.sgk.gov.tr/Content/Post/2e0c9e1a-2cfe-4456-af10-49d3de0c58ba/Prime-Esas-Kazanc-Miktarlari-2026-01-14-10-35-39">SGK genel 9 kat kuralı; bağlantıdaki parasal tablo 2026 karşılaştırmasıdır</a> ·
+              <a class="text-emerald-400 hover:text-emerald-300" target="_blank" rel="noopener noreferrer" href="https://www.csgb.gov.tr/poco-pages/asgari-ucret">ÇSGB 2027 asgari ücret</a>.
+              Son güncelleme: 1 Ocak 2027. Vergi yayımı 31 Aralık 2026; asgari ücret açıklaması 22 Aralık 2026; uygulama 2027.
             </p>
           </div>
         </div>
@@ -393,7 +393,7 @@
   </section>
 
     <!-- =================== FOOTER =================== -->
-<section class="card p-6 mt-8" style="max-width:1000px;margin:24px auto"><p class="text-xs text-emerald-400">25 Kasım 2026 kaynak güncellemesi</p><h2 class="text-2xl font-bold text-white mt-3">2026 yeniden değerleme oranı resmen %27,83</h2><p class="text-slate-400 mt-3">24 Kasım VUK 599 ilanı ve 1 Ocak 2027 yürürlüklü e-belge değişikliği ayrı gösterildi. Mevcut dönem hesapları 2027 kesin tarifesiymiş gibi otomatik yükseltilmedi.</p><a class="text-emerald-400 inline-block mt-4" href="2026-yeniden-degerleme-2027-vergi-senaryosu.html">Kaynak, yöntem ve güncel bilgiler →</a></section><section class="card p-6" style="max-width:1000px;margin:24px auto"><p class="text-xs text-emerald-400">23 Aralık 2026 · Kaynak kontrolü</p><h2 class="text-xl font-bold text-white mt-3">Bu araç 2026 bordrosudur; 2027 genel bordro hesabı değildir</h2><p class="text-sm text-slate-400 mt-3">2027 asgari ücret rehberi eklendi. Bu sayfadaki vergi dilimleri ve istisna hesabı 2026 dönemine aittir. 2027 net/brüt asgari ücret tablosu, tek başına 2027 gelir vergisi tarifesini belirlemez. <a href="2027-asgari-ucret-net-brut-hane-butcesi-hesaplama.html">Kaynaklı rehber ve dönem ayrımı</a>.</p></section></main>
+</main>
 <footer class="bg-navy-950 border-t border-white/5">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
 
@@ -509,21 +509,21 @@
       }
     });
 
-    // ============ 2026 VERGİ VERİLERİ ============
-    const tl = new Intl.NumberFormat('tr-TR', { style: 'currency', currency: 'TRY', maximumFractionDigits: 0 });
+    // ============ 2027 VERGİ VERİLERİ ============
+    const tl = new Intl.NumberFormat('tr-TR', { style: 'currency', currency: 'TRY', minimumFractionDigits: 2, maximumFractionDigits: 2 });
     const tl2 = new Intl.NumberFormat('tr-TR', { style: 'currency', currency: 'TRY', maximumFractionDigits: 2 });
 
-    const BRUT_ASGARI_UCRET = 33030.00;      // 2026 aylık brüt asgari ücret
+    const BRUT_ASGARI_UCRET = 42966.00;      // 2027 aylık brüt asgari ücret
     const SGK_ISCI_ORANI = 0.14;             // Malullük-Yaşlılık-Genel Sağlık
     const ISSIZLIK_ISCI_ORANI = 0.01;        // İşsizlik sigortası işçi payı
-    const SGK_TAVAN_AYLIK = BRUT_ASGARI_UCRET * 9; // 2026: taban x 9 (7566 sayılı Kanun)
+    const SGK_TAVAN_AYLIK = BRUT_ASGARI_UCRET * 9; // 2027: taban x 9 (7566 sayılı Kanun)
     const DAMGA_VERGISI_ORANI = 0.00759;     // binde 7,59
 
     const GV_DILIMLERI = [
-      { limit: 190000, oran: 0.15 },
-      { limit: 400000, oran: 0.20 },
-      { limit: 1500000, oran: 0.27 },
-      { limit: 5300000, oran: 0.35 },
+      { limit: 240000, oran: 0.15 },
+      { limit: 500000, oran: 0.20 },
+      { limit: 1900000, oran: 0.27 },
+      { limit: 6700000, oran: 0.35 },
       { limit: Infinity, oran: 0.40 }
     ];
 
@@ -564,12 +564,14 @@
       errorMsg.classList.add('hidden');
 
       const brutMaas = parseFloat(document.getElementById('brutMaas').value);
-      const ekGelir = parseFloat(document.getElementById('ekGelir').value) || 0;
+      const ekGelir = 0;
       const engelliIndirimi = parseFloat(document.getElementById('engelliIndirimi').value) || 0;
 
-      if (isNaN(brutMaas) || brutMaas <= 0) {
-        errorMsg.textContent = 'Lütfen geçerli bir brüt aylık maaş girin.';
+      if (!Number.isFinite(brutMaas) || brutMaas < BRUT_ASGARI_UCRET || brutMaas > 1e9) {
+        errorMsg.textContent = 'Tam ay standart 4/a için en az 42.966 TL geçerli brüt ücret girin; kısmi süreli/eksik ay desteklenmez.';
         errorMsg.classList.remove('hidden');
+        results.classList.add('hidden');
+        placeholder.classList.remove('hidden');
         return;
       }
 
